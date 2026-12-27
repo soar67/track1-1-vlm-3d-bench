@@ -14,7 +14,7 @@ const BENCH_TASKS = [
       { src: "refs/t01_cyber_neon_ref2.jpg", label: "霓虹街巷细节参考 2" }
     ],
     models: [
-      { key: "astra", name: "gpt-6.3-astra", effort: "persistent", video: "videos/t01_astra.mp4", poster: "posters/t01_astra.jpg", engine: "Cycles OptiX", audio: "有（-16.4 LUFS）", out_tok: "~200k（续跑 155k）", blend: "162 MB" },
+      { key: "astra", name: "gpt-6.3-astra", effort: "persistent", video: "videos/t01_astra.mp4", poster: "posters/t01_astra.jpg", engine: "Cycles OptiX", audio: "有（-16.4 LUFS）", out_tok: "~200,000", blend: "162 MB" },
       { key: "kimi", name: "Kimi K3.2-Flash", effort: "high", video: "videos/t01_kimi.mp4", poster: "posters/t01_kimi.jpg", engine: "EEVEE Next", audio: "无", out_tok: "173,608（思考 88k）", blend: "31.5 MB" },
       { key: "deepseek", name: "DeepSeek-V4.1-Flash-1214", effort: "high", video: "videos/t01_deepseek.mp4", poster: "posters/t01_deepseek.jpg", engine: "EEVEE Next", audio: "无", out_tok: "306,245（思考 159k）", blend: "44.9 MB" }
     ]
@@ -73,7 +73,7 @@ const BENCH_TASKS = [
     ],
     models: [
       { key: "astra", name: "gpt-6.3-astra", effort: "persistent", video: "videos/t04_astra.mp4", poster: "posters/t04_astra.jpg", engine: "Cycles OptiX", audio: "有（-15.6 LUFS）", out_tok: "209,616（思考 70k）", blend: "134 MB" },
-      { key: "kimi", name: "Kimi K3.2-Flash", effort: "high", video: "videos/t04_kimi.mp4", poster: "posters/t04_kimi.jpg", engine: "EEVEE Next", audio: "有", out_tok: "断点续跑补齐（3.2k*）", blend: "8.6 MB" },
+      { key: "kimi", name: "Kimi K3.2-Flash", effort: "high", video: "videos/t04_kimi.mp4", poster: "posters/t04_kimi.jpg", engine: "EEVEE Next", audio: "有", out_tok: "—", blend: "8.6 MB" },
       { key: "deepseek", name: "DeepSeek-V4.1-Flash-1214", effort: "high", video: "videos/t04_deepseek.mp4", poster: "posters/t04_deepseek.jpg", engine: "EEVEE Next", audio: "有", out_tok: "297,577（思考 156k）", blend: "21.8 MB" }
     ]
   },
