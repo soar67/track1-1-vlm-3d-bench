@@ -99,6 +99,17 @@ const BENCH_TASKS = [
         "audio": "无",
         "out_tok": "40,476（思考 12k）",
         "blend": "0.3 MB"
+      },
+      {
+        "key": "astra_p",
+        "name": "GPT-6.3 Astra (旗舰)",
+        "effort": "旗舰 · persistent",
+        "video": "videos/t01_astra_p.mp4",
+        "poster": "posters/t01_astra_p.jpg",
+        "engine": "Cycles OptiX",
+        "audio": "有（-16.4 LUFS）",
+        "out_tok": "~200,000",
+        "blend": "162 MB"
       }
     ]
   },
@@ -202,6 +213,17 @@ const BENCH_TASKS = [
         "audio": "无",
         "out_tok": "44,575（思考 12k）",
         "blend": "5.7 MB"
+      },
+      {
+        "key": "astra_p",
+        "name": "GPT-6.3 Astra (旗舰)",
+        "effort": "旗舰 · persistent",
+        "video": "videos/t02_astra_p.mp4",
+        "poster": "posters/t02_astra_p.jpg",
+        "engine": "Cycles OptiX",
+        "audio": "有",
+        "out_tok": "196,002（思考 73k）",
+        "blend": "65 MB"
       }
     ]
   },
@@ -305,6 +327,17 @@ const BENCH_TASKS = [
         "audio": "有",
         "out_tok": "35,138（思考 11k）",
         "blend": "28.8 MB"
+      },
+      {
+        "key": "astra_p",
+        "name": "GPT-6.3 Astra (旗舰)",
+        "effort": "旗舰 · persistent",
+        "video": "videos/t03_astra_p.mp4",
+        "poster": "posters/t03_astra_p.jpg",
+        "engine": "Cycles OptiX",
+        "audio": "有",
+        "out_tok": "156,404（思考 41k）",
+        "blend": "50 MB"
       }
     ]
   },
@@ -400,6 +433,17 @@ const BENCH_TASKS = [
         "audio": "有",
         "out_tok": "28,406（思考 13k）",
         "blend": "10.6 MB"
+      },
+      {
+        "key": "astra_p",
+        "name": "GPT-6.3 Astra (旗舰)",
+        "effort": "旗舰 · persistent",
+        "video": "videos/t04_astra_p.mp4",
+        "poster": "posters/t04_astra_p.jpg",
+        "engine": "Cycles OptiX",
+        "audio": "有（-15.6 LUFS）",
+        "out_tok": "209,616（思考 70k）",
+        "blend": "134 MB"
       }
     ]
   },
@@ -499,6 +543,17 @@ const BENCH_TASKS = [
         "audio": "有",
         "out_tok": "42,755（思考 12k）",
         "blend": "5.4 MB"
+      },
+      {
+        "key": "astra_p",
+        "name": "GPT-6.3 Astra (旗舰)",
+        "effort": "旗舰 · persistent",
+        "video": "videos/t05_astra_p.mp4",
+        "poster": "posters/t05_astra_p.jpg",
+        "engine": "Cycles OptiX",
+        "audio": "有",
+        "out_tok": "246,624（思考 49k）",
+        "blend": "48 MB"
       }
     ]
   },
@@ -594,6 +649,17 @@ const BENCH_TASKS = [
         "audio": "无",
         "out_tok": "90,586（思考 43k）",
         "blend": "0.6 MB"
+      },
+      {
+        "key": "astra_p",
+        "name": "GPT-6.3 Astra (旗舰)",
+        "effort": "旗舰 · persistent",
+        "video": "videos/t06_astra_p.mp4",
+        "poster": "posters/t06_astra_p.jpg",
+        "engine": "Cycles OptiX",
+        "audio": "有（-16.0 LUFS）",
+        "out_tok": "268,059（思考 78k）",
+        "blend": "273 MB"
       }
     ]
   },
@@ -684,6 +750,17 @@ const BENCH_TASKS = [
         "audio": "有",
         "out_tok": "73,535（思考 40k）",
         "blend": "3.9 MB"
+      },
+      {
+        "key": "astra_p",
+        "name": "GPT-6.3 Astra (旗舰)",
+        "effort": "旗舰 · persistent",
+        "video": "videos/t07_astra_p.mp4",
+        "poster": "posters/t07_astra_p.jpg",
+        "engine": "Cycles OptiX",
+        "audio": "有（-15.5 LUFS）",
+        "out_tok": "184,808（思考 62k）",
+        "blend": "406 MB"
       }
     ]
   }

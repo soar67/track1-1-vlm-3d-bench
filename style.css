@@ -162,6 +162,11 @@ body {
   background: #fff;
   border-style: dashed;
 }
+.m-chip[data-model="astra_p"].active {
+  background: #fef3c7;
+  border-color: #d97706;
+  color: #92400e;
+}
 
 .col-toggle {
   display: inline-flex;
@@ -385,6 +390,10 @@ body.cols-4 .models-grid { grid-template-columns: repeat(4, 1fr); }
   flex-direction: column;
 }
 .model-col.hidden { display: none; }
+.model-col.flagship {
+  border-color: #f59e0b;
+  box-shadow: 0 2px 12px rgba(245, 158, 11, 0.14);
+}
 
 .model-head {
   padding: 10px 14px;
@@ -401,6 +410,7 @@ body.cols-4 .models-grid { grid-template-columns: repeat(4, 1fr); }
 .model-head.minimax  { background: #fdf2f8; }
 .model-head.qwen4    { background: #ecfeff; }
 .model-head.glm53    { background: #f0fdf4; }
+.model-head.astra_p  { background: linear-gradient(135deg, #fef3c7 0%, #ecfdf5 100%); }
 
 .model-name { font-weight: 700; font-size: 15.5px; }
 .model-head.astra .model-name    { color: #0f766e; }
@@ -410,6 +420,7 @@ body.cols-4 .models-grid { grid-template-columns: repeat(4, 1fr); }
 .model-head.minimax .model-name  { color: #be185d; }
 .model-head.qwen4 .model-name    { color: #0e7490; }
 .model-head.glm53 .model-name    { color: #15803d; }
+.model-head.astra_p .model-name  { color: #92400e; }
 
 .model-tag {
   font-size: 12px;
@@ -419,6 +430,11 @@ body.cols-4 .models-grid { grid-template-columns: repeat(4, 1fr); }
   background: rgba(255, 255, 255, 0.88);
   color: var(--muted);
   border: 1px solid rgba(15, 23, 42, 0.08);
+}
+.model-head.astra_p .model-tag {
+  background: #fef3c7;
+  color: #b45309;
+  border-color: #f59e0b;
 }
 
 .video-wrap {

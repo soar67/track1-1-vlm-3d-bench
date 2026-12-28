@@ -3,15 +3,15 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Track 1.1 · 3D VLM Benchmark — 7 模型横向对比</title>
+  <title>Track 1.1 · 3D VLM Benchmark — 7 模型 + 旗舰款横向对比</title>
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="cols-3">
+<body class="cols-4">
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
         Track 1.1 · 3D VLM Benchmark
-        <span class="brand-badge">7 Models × 7 Tasks · Unified High Effort</span>
+        <span class="brand-badge">7 High Models + Persistent Flagship × 7 Tasks</span>
       </div>
       <nav class="nav-pills" id="nav-pills"></nav>
     </div>
@@ -19,14 +19,13 @@
 
   <main class="container">
     <section class="hero">
-      <h1>开放式 3D 空间创造基准 · 7 大模型横向对比</h1>
+      <h1>开放式 3D 空间创造基准 · 7 大模型 + 旗舰款横向对比</h1>
       <p>
-        完全一致的 Blender 4.5.17 LTS + RTX 5090 + Codex CLI 自主代理环境、相同提示词与参考素材、全员统一 <strong><code>high</code> 思考强度</strong> 与预算约束下，横向展示
-        <strong>GPT-6.3 Astra</strong>、<strong>Kimi K3.1 Pro</strong>、<strong>Kimi K3.2 Flash</strong>、<strong>DeepSeek-V4.1-Flash-1214</strong>、<strong>MiniMax M4</strong>、<strong>Qwen4 Max</strong> 与 <strong>GLM-5.3 Flash</strong> 的 30 秒 3D 短片生成表现。
+        完全一致的 Blender 4.5.17 LTS + RTX 5090 + Codex CLI 自主代理环境、相同提示词与参考素材下，前 7 款为统一 <strong><code>high</code> 思考强度</strong> 盲测对比（<strong>GPT-6.3 Astra</strong>、<strong>Kimi K3.1 Pro</strong>、<strong>Kimi K3.2 Flash</strong>、<strong>DeepSeek-V4.1-Flash-1214</strong>、<strong>MiniMax M4</strong>、<strong>Qwen4 Max</strong>、<strong>GLM-5.3 Flash</strong>），末位附加 <strong>GPT-6.3 Astra（<code>persistent</code> 旗舰档位）</strong> 作为能力上限参考。
       </p>
       <div class="hero-meta">
-        <span class="meta-chip">统一规格：<strong>1280×720 · 24fps · 30.0s（49/49 达标）</strong></span>
-        <span class="meta-chip">统一思考档位：<strong>high</strong></span>
+        <span class="meta-chip">统一规格：<strong>1280×720 · 24fps · 30.0s（56/56 达标）</strong></span>
+        <span class="meta-chip">思考档位：<strong>7 款统一 high + 末位 persistent 旗舰参考</strong></span>
         <span class="meta-chip">单题预算：<strong>600,000 Output Tokens | 1,800s 总渲染时间</strong></span>
         <span class="meta-chip">引擎与音频：<strong>不设限（模型自主决策）</strong></span>
       </div>
@@ -40,8 +39,8 @@
         <span class="filter-label">每行列数：</span>
         <div class="col-toggle">
           <button class="col-btn" onclick="setCols(2, this)">2 列</button>
-          <button class="col-btn active" onclick="setCols(3, this)">3 列</button>
-          <button class="col-btn" onclick="setCols(4, this)">4 列</button>
+          <button class="col-btn" onclick="setCols(3, this)">3 列</button>
+          <button class="col-btn active" onclick="setCols(4, this)">4 列</button>
         </div>
       </div>
     </section>
@@ -49,7 +48,7 @@
     <div id="tasks-root"></div>
 
     <footer class="footer">
-      Track 1.1 Multimodal 3D VLM Benchmark · 7 Models × 7 Tasks = 49 Runs (All Verified 30.00s · 1280×720 · 24fps)
+      Track 1.1 Multimodal 3D VLM Benchmark · 7 Unified High-Effort Models + 1 Persistent Flagship × 7 Tasks = 56 Runs (All Verified 30.00s · 1280×720 · 24fps)
     </footer>
   </main>
 
@@ -60,13 +59,14 @@
   <script src="data.js"></script>
   <script>
     const MODEL_LIST = [
-      { key: 'astra',    label: 'GPT-6.3 Astra' },
+      { key: 'astra',    label: 'GPT-6.3 Astra (high)' },
       { key: 'kimi_pro', label: 'Kimi K3.1 Pro' },
       { key: 'kimi',     label: 'Kimi K3.2 Flash' },
       { key: 'deepseek', label: 'DeepSeek 1214' },
       { key: 'minimax',  label: 'MiniMax M4' },
       { key: 'qwen4',    label: 'Qwen4 Max' },
-      { key: 'glm53',    label: 'GLM-5.3 Flash' }
+      { key: 'glm53',    label: 'GLM-5.3 Flash' },
+      { key: 'astra_p',  label: '★ GPT-6.3 Astra 旗舰 (persistent)' }
     ];
     const activeModels = new Set(MODEL_LIST.map(m => m.key));
 
@@ -128,7 +128,7 @@
     });
     const resetBtn = document.createElement('button');
     resetBtn.className = 'm-chip util-btn';
-    resetBtn.textContent = '全选 7 模型';
+    resetBtn.textContent = '全选 8 款';
     resetBtn.onclick = () => {
       MODEL_LIST.forEach(m => activeModels.add(m.key));
       applyModelFilter();
@@ -171,7 +171,7 @@
         : `<div class="no-refs">纯文本自由创作（无参考图约束）</div>`;
 
       const colsHtml = t.models.map(m => `
-        <div class="model-col" data-model="${esc(m.key)}">
+        <div class="model-col${m.key === 'astra_p' ? ' flagship' : ''}" data-model="${esc(m.key)}">
           <div class="model-head ${esc(m.key)}">
             <span class="model-name">${esc(m.name)}</span>
             <span class="model-tag">${esc(m.effort)}</span>
@@ -227,7 +227,7 @@
         </div>
 
         <div class="sync-bar">
-          <span class="box-label">7 模型生成结果对比（同步播放默认仅开启首个可见模型声音，可按上方标签任意筛选模型）</span>
+          <span class="box-label">8 组生成结果对比（前 7 款统一 high 档位，末位为 GPT-6.3 Astra persistent 旗舰参考；同步播放默认仅开启首个可见模型声音）</span>
           <div class="sync-actions">
             <button class="btn btn-primary" onclick="syncPlay('${t.id}', true)">▶ 从头同步播放可见模型</button>
             <button class="btn" onclick="syncPlay('${t.id}', false)">▶ 继续同步</button>
